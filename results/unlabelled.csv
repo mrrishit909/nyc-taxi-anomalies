@@ -1,0 +1,43 @@
+group,detector,days,alarm_days
+"days with < 10,000 trips (the feed collapsed)",rz,3,1
+"days with < 10,000 trips (the feed collapsed)",sz,3,3
+"days with < 10,000 trips (the feed collapsed)",szh,3,3
+"days with < 10,000 trips (the feed collapsed)",si,3,3
+"days with < 10,000 trips (the feed collapsed)",sih,3,3
+"days with < 10,000 trips (the feed collapsed)",if,3,3
+"days with < 10,000 trips (the feed collapsed)",ifh,3,3
+Christmas Eve,rz,3,0
+Christmas Eve,sz,3,3
+Christmas Eve,szh,3,3
+Christmas Eve,si,3,3
+Christmas Eve,sih,3,3
+Christmas Eve,if,3,3
+Christmas Eve,ifh,3,3
+New Year's Eve,rz,3,0
+New Year's Eve,sz,3,3
+New Year's Eve,szh,3,3
+New Year's Eve,si,3,1
+New Year's Eve,sih,3,1
+New Year's Eve,if,3,3
+New Year's Eve,ifh,3,3
+Friday after Thanksgiving,rz,3,0
+Friday after Thanksgiving,sz,3,3
+Friday after Thanksgiving,szh,3,3
+Friday after Thanksgiving,si,3,3
+Friday after Thanksgiving,sih,3,3
+Friday after Thanksgiving,if,3,3
+Friday after Thanksgiving,ifh,3,3
+week of the congestion fee (5-11 Jan 2025),rz,7,0
+week of the congestion fee (5-11 Jan 2025),sz,7,0
+week of the congestion fee (5-11 Jan 2025),szh,7,0
+week of the congestion fee (5-11 Jan 2025),si,7,0
+week of the congestion fee (5-11 Jan 2025),sih,7,0
+week of the congestion fee (5-11 Jan 2025),if,7,7
+week of the congestion fee (5-11 Jan 2025),ifh,7,7
+all other unlabelled test days,rz,1271,78
+all other unlabelled test days,sz,1271,565
+all other unlabelled test days,szh,1271,551
+all other unlabelled test days,si,1271,647
+all other unlabelled test days,sih,1271,647
+all other unlabelled test days,if,1271,1191
+all other unlabelled test days,ifh,1271,1197

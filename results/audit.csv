@@ -1,0 +1,22 @@
+check,value
+months of trip files,56
+trip records read,197562001
+trips kept (stamped inside their file's month),197559027
+trips dropped (stamped outside their file's month),2974
+hours in the series,40896
+days,1704
+hours with no trips,5
+"spring-forward hours (no trips), masked",5
+"fall-back hours (two hours of trips), masked",4
+spring-forward hours: trips in the hour before / after (mean),5371.6
+fall-back hours: trips in the hour (mean),9613.5
+fall-back hours: the same hour a week earlier (mean),6323.25
+fall-back hours that fall on marathon day,4
+Central Park days with SNOW / PRCP,1704 / 1704
+Central Park values dropped for a quality flag,0
+lowest daily total,4229.0
+date of the lowest daily total,2022-09-18
+"days with fewer than 10,000 trips (a typical day has about 116,000; the feed collapsed)",4
+their dates,2022-09-18 2023-09-22 2023-09-23 2023-09-24
+hours scored (test period),32129
+share of isolation-forest training hours inside labelled windows (mean),0.03567128523650263

@@ -1,0 +1,18 @@
+key,value
+test days,1339
+test weeks,191.28571428571428
+dev days,265
+first scored day,2022-04-11
+last day,2026-08-31
+"holiday windows, test",39
+"holiday windows, dev",8
+"holiday windows, warm-up",3
+"marathon windows, test",3
+"marathon windows, dev",1
+"marathon windows, warm-up",0
+"snow windows, test",2
+"snow windows, dev",0
+"snow windows, warm-up",2
+"flood windows, test",4
+"flood windows, dev",0
+"flood windows, warm-up",0
