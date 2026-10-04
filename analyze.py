@@ -58,7 +58,7 @@ A_FP, A_FN = 0.11, 1.0
 SNOW_MM, RAIN_TENTH_MM = 102, 635
 MARATHONS = {2022: date(2022, 11, 6), 2023: date(2023, 11, 5), 2024: date(2024, 11, 3), 2025: date(2025, 11, 2)}   # NYRR / TCS NYC Marathon, as published
 CONV = {"rz": 3.0, "sz": 3.0, "szh": 3.0, "si": 1.5, "sih": 1.5, "if": 0.5, "ifh": 0.5, "sz_mean": 3.0, "if_clean": 0.5}
-GRID = {"z": [round(1.0 + 0.25 * i, 2) for i in range(37)], "iqr": [round(0.25 * i, 2) for i in range(41)], "if": [round(0.40 + 0.01 * i, 2) for i in range(41)]}
+GRID = {"z": [round(1.0 + 0.25 * i, 2) for i in range(77)], "iqr": [round(0.25 * i, 2) for i in range(81)], "if": [round(0.40 + 0.01 * i, 2) for i in range(41)]}
 KIND = {"rz": "z", "sz": "z", "szh": "z", "sz_mean": "z", "si": "iqr", "sih": "iqr", "if": "if", "ifh": "if", "if_clean": "if"}
 LABEL = {"rz": "rolling z-score", "sz": "seasonal z", "szh": "seasonal z + holidays", "si": "seasonal IQR", "sih": "seasonal IQR + holidays", "if": "isolation forest",
          "ifh": "isolation forest + holidays as Sundays", "sz_mean": "seasonal z, mean/sd", "if_clean": "isolation forest, events removed"}

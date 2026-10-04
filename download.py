@@ -3,12 +3,12 @@
     ~/tools/venv/bin/python download.py   -> data/hourly_counts.csv, data/USW00094728.csv.gz, results/pull.json
 
 The trips: the NYC Taxi & Limousine Commission (TLC) Trip Record Data, one yellow-taxi Parquet file per month
-(https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page, files on https://d37ci6vzurychx.cloudfront.net/trip-data/). The data are published
-by the City of New York as open data; TLC states no restriction beyond its disclaimer that it makes no warranty of accuracy. Cite: NYC Taxi and
-Limousine Commission, Trip Record Data. The files are fetched one month at a time (about 40 to 75 MB each), only the pickup timestamp is read, the
+(https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page, files on https://d37ci6vzurychx.cloudfront.net/trip-data/). TLC's page states no
+licence or restriction on use, only a disclaimer that TLC makes no representations as to the accuracy of the data (collected by the taxi technology providers).
+Cite: NYC Taxi and Limousine Commission, Trip Record Data. The files are fetched one month at a time (about 40 to 75 MB each), only the pickup timestamp is read, the
 pickups are counted by local clock hour, and the Parquet file is deleted at once: only the counts are kept (data/hourly_counts.csv, one row per
 hour, 0 where no trip began; data/months/ holds the per-month counts so an interrupted run resumes). Trips stamped outside the month of their file
-(a handful have 2002 or 2008 dates) are counted and dropped. The weather: NOAA GHCN-Daily, Central Park station USW00094728 (US public domain),
+(a handful have 2002 or 2008 dates) are counted and dropped. The weather: NOAA GHCN-Daily, Central Park station USW00094728 (NOAA states no licence beyond asking for citation),
 used only to label snowy and very wet days. Nothing in data/ is committed; results/pull.json has the sizes, checksums and row counts.
 """
 import hashlib
