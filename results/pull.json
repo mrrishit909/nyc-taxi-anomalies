@@ -1,0 +1,570 @@
+{
+  "pulled": "2026-10-04",
+  "files": {
+    "yellow_tripdata_2022-01.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2022-01.parquet",
+      "bytes": 38139949,
+      "sha256": "797d6f008e67c3e3371b7f957ab97dbc2b38a9fb0ac083cb5eae4b0297b32372",
+      "rows": 2463931,
+      "rows_in_month": 2463879,
+      "rows_outside_month": 52,
+      "first_pickup_in_month": "2022-01-01 00:00",
+      "last_pickup_in_month": "2022-01-31 23:00"
+    },
+    "yellow_tripdata_2022-02.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2022-02.parquet",
+      "bytes": 45616512,
+      "sha256": "9905ead83ac16ae4a2915cb44ab1edb9c53eb3ac5a77a71f2a2e3ba18d59efb4",
+      "rows": 2979431,
+      "rows_in_month": 2979367,
+      "rows_outside_month": 64,
+      "first_pickup_in_month": "2022-02-01 00:00",
+      "last_pickup_in_month": "2022-02-28 23:00"
+    },
+    "yellow_tripdata_2022-03.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2022-03.parquet",
+      "bytes": 55682369,
+      "sha256": "b8b63566178c65da758cc292338ebc308534eb57607085fc67b2c939ae6035e3",
+      "rows": 3627882,
+      "rows_in_month": 3627793,
+      "rows_outside_month": 89,
+      "first_pickup_in_month": "2022-03-01 00:00",
+      "last_pickup_in_month": "2022-03-31 23:00"
+    },
+    "yellow_tripdata_2022-04.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2022-04.parquet",
+      "bytes": 55222692,
+      "sha256": "8c4162f28244098bd40f150f5f639cc1f41673e0f0df47e6399d7d374c224049",
+      "rows": 3599920,
+      "rows_in_month": 3599762,
+      "rows_outside_month": 158,
+      "first_pickup_in_month": "2022-04-01 00:00",
+      "last_pickup_in_month": "2022-04-30 23:00"
+    },
+    "yellow_tripdata_2022-05.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2022-05.parquet",
+      "bytes": 55558821,
+      "sha256": "6946b56ee057b72dced2204e0c10f2be2e1b7358c5b2c2943f88d2310089c43c",
+      "rows": 3588295,
+      "rows_in_month": 3588152,
+      "rows_outside_month": 143,
+      "first_pickup_in_month": "2022-05-01 00:00",
+      "last_pickup_in_month": "2022-05-31 23:00"
+    },
+    "yellow_tripdata_2022-06.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2022-06.parquet",
+      "bytes": 55365184,
+      "sha256": "a08f27ea544a500a6e10637605e5906e246e2836435ba1c05a3a3521faf42389",
+      "rows": 3558124,
+      "rows_in_month": 3557612,
+      "rows_outside_month": 512,
+      "first_pickup_in_month": "2022-06-01 00:00",
+      "last_pickup_in_month": "2022-06-30 23:00"
+    },
+    "yellow_tripdata_2022-07.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2022-07.parquet",
+      "bytes": 49367712,
+      "sha256": "5aa3c2a9deb55f09527e76e6f94a8185a4a04cd6361c8082ff6d6e64ab817d5b",
+      "rows": 3174394,
+      "rows_in_month": 3174312,
+      "rows_outside_month": 82,
+      "first_pickup_in_month": "2022-07-01 00:00",
+      "last_pickup_in_month": "2022-07-31 23:00"
+    },
+    "yellow_tripdata_2022-08.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2022-08.parquet",
+      "bytes": 49717159,
+      "sha256": "7c2d8f6ad71d3b0e432a77553224ea69f473d0b8bdff24a5b11d289ac5388536",
+      "rows": 3152677,
+      "rows_in_month": 3152624,
+      "rows_outside_month": 53,
+      "first_pickup_in_month": "2022-08-01 00:00",
+      "last_pickup_in_month": "2022-08-31 23:00"
+    },
+    "yellow_tripdata_2022-09.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2022-09.parquet",
+      "bytes": 49619957,
+      "sha256": "1ce6af91b4eb1583d3e710fec414c0aedddec96517b309506e7d12c3de72bb02",
+      "rows": 3183767,
+      "rows_in_month": 3183690,
+      "rows_outside_month": 77,
+      "first_pickup_in_month": "2022-09-01 00:00",
+      "last_pickup_in_month": "2022-09-30 23:00"
+    },
+    "yellow_tripdata_2022-10.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2022-10.parquet",
+      "bytes": 57061938,
+      "sha256": "3f3cab00e7d236735d3ab227e54ffe48fd28b0afbb30ae90d843d7a065a3ae69",
+      "rows": 3675411,
+      "rows_in_month": 3675320,
+      "rows_outside_month": 91,
+      "first_pickup_in_month": "2022-10-01 00:00",
+      "last_pickup_in_month": "2022-10-31 23:00"
+    },
+    "yellow_tripdata_2022-11.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2022-11.parquet",
+      "bytes": 50106631,
+      "sha256": "bf9fc6cd403320f2d00c2672fe1d4d58594c56ed7f64ab9bc7021d4c12bb543c",
+      "rows": 3252717,
+      "rows_in_month": 3252620,
+      "rows_outside_month": 97,
+      "first_pickup_in_month": "2022-11-01 00:00",
+      "last_pickup_in_month": "2022-11-30 23:00"
+    },
+    "yellow_tripdata_2022-12.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2022-12.parquet",
+      "bytes": 53640739,
+      "sha256": "4a9a69306bd36547b2eed3ecfa7365b53c2872f45b9647834dbd5166dee93708",
+      "rows": 3399549,
+      "rows_in_month": 3399503,
+      "rows_outside_month": 46,
+      "first_pickup_in_month": "2022-12-01 00:00",
+      "last_pickup_in_month": "2022-12-31 23:00"
+    },
+    "yellow_tripdata_2023-01.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-01.parquet",
+      "bytes": 47673370,
+      "sha256": "32df6f67578fa86c484a6b5ef23a5281992ff085521082340b0f9e5889e9a572",
+      "rows": 3066766,
+      "rows_in_month": 3066718,
+      "rows_outside_month": 48,
+      "first_pickup_in_month": "2023-01-01 00:00",
+      "last_pickup_in_month": "2023-01-31 23:00"
+    },
+    "yellow_tripdata_2023-02.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-02.parquet",
+      "bytes": 47748012,
+      "sha256": "4809e6aaac64f05a62d16a25d55713be1537ad64fc261e895eaf2d2120fe750a",
+      "rows": 2913955,
+      "rows_in_month": 2913900,
+      "rows_outside_month": 55,
+      "first_pickup_in_month": "2023-02-01 00:00",
+      "last_pickup_in_month": "2023-02-28 23:00"
+    },
+    "yellow_tripdata_2023-03.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-03.parquet",
+      "bytes": 56127762,
+      "sha256": "e7d44943111b007bf0e7084863511886e0db29f862f9a96239383a1f86c6c26e",
+      "rows": 3403766,
+      "rows_in_month": 3403577,
+      "rows_outside_month": 189,
+      "first_pickup_in_month": "2023-03-01 00:00",
+      "last_pickup_in_month": "2023-03-31 23:00"
+    },
+    "yellow_tripdata_2023-04.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-04.parquet",
+      "bytes": 54222699,
+      "sha256": "95c01c53c865e06489179bdecce3a59603697a1557c4d5d183c20ae13a144dc6",
+      "rows": 3288250,
+      "rows_in_month": 3288155,
+      "rows_outside_month": 95,
+      "first_pickup_in_month": "2023-04-01 00:00",
+      "last_pickup_in_month": "2023-04-30 23:00"
+    },
+    "yellow_tripdata_2023-05.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-05.parquet",
+      "bytes": 58654627,
+      "sha256": "9bd7d1c557bb9d0413619ba296b4828b884852a70bd07f2230b83f080d9a8591",
+      "rows": 3513649,
+      "rows_in_month": 3513599,
+      "rows_outside_month": 50,
+      "first_pickup_in_month": "2023-05-01 00:00",
+      "last_pickup_in_month": "2023-05-31 23:00"
+    },
+    "yellow_tripdata_2023-06.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-06.parquet",
+      "bytes": 54999465,
+      "sha256": "3e60e29b5df45683948b68acbfb503aa459d14162c610622585c6580fdbfc73a",
+      "rows": 3307234,
+      "rows_in_month": 3307193,
+      "rows_outside_month": 41,
+      "first_pickup_in_month": "2023-06-01 00:00",
+      "last_pickup_in_month": "2023-06-30 23:00"
+    },
+    "yellow_tripdata_2023-07.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-07.parquet",
+      "bytes": 48361828,
+      "sha256": "98504ae351d920e9e0b61241f5707f90ee1588cfb199c378459234b5035805ab",
+      "rows": 2907108,
+      "rows_in_month": 2907049,
+      "rows_outside_month": 59,
+      "first_pickup_in_month": "2023-07-01 00:00",
+      "last_pickup_in_month": "2023-07-31 23:00"
+    },
+    "yellow_tripdata_2023-08.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-08.parquet",
+      "bytes": 48152353,
+      "sha256": "84ce36a2f84fa14c12fd976c79a7d4f30c871f1782b08ca7c27bb76ab946e66b",
+      "rows": 2824209,
+      "rows_in_month": 2824175,
+      "rows_outside_month": 34,
+      "first_pickup_in_month": "2023-08-01 00:00",
+      "last_pickup_in_month": "2023-08-31 23:00"
+    },
+    "yellow_tripdata_2023-09.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-09.parquet",
+      "bytes": 47895515,
+      "sha256": "091bf156bea5bb10bd217f5f12375f966f8789349af45d5ee4153e3e1e077a87",
+      "rows": 2846722,
+      "rows_in_month": 2846690,
+      "rows_outside_month": 32,
+      "first_pickup_in_month": "2023-09-01 00:00",
+      "last_pickup_in_month": "2023-09-30 23:00"
+    },
+    "yellow_tripdata_2023-10.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-10.parquet",
+      "bytes": 59009059,
+      "sha256": "dc5f069476d350df802ed8120f3b39ec321c34cfa905381e87f608c78ca0c645",
+      "rows": 3522285,
+      "rows_in_month": 3522232,
+      "rows_outside_month": 53,
+      "first_pickup_in_month": "2023-10-01 00:00",
+      "last_pickup_in_month": "2023-10-31 23:00"
+    },
+    "yellow_tripdata_2023-11.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-11.parquet",
+      "bytes": 56094653,
+      "sha256": "af203de0e73a92d640121f02a34326f25037d62380fc406237c87c2a4231ae58",
+      "rows": 3339715,
+      "rows_in_month": 3339684,
+      "rows_outside_month": 31,
+      "first_pickup_in_month": "2023-11-01 00:00",
+      "last_pickup_in_month": "2023-11-30 23:00"
+    },
+    "yellow_tripdata_2023-12.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-12.parquet",
+      "bytes": 56804275,
+      "sha256": "ab4f4db11cb31484747f62eb507c13fcfaff290aaf59c13e6465dea0b1166b9c",
+      "rows": 3376567,
+      "rows_in_month": 3376524,
+      "rows_outside_month": 43,
+      "first_pickup_in_month": "2023-12-01 00:00",
+      "last_pickup_in_month": "2023-12-31 23:00"
+    },
+    "yellow_tripdata_2024-01.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-01.parquet",
+      "bytes": 49961641,
+      "sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+      "rows": 2964624,
+      "rows_in_month": 2964606,
+      "rows_outside_month": 18,
+      "first_pickup_in_month": "2024-01-01 00:00",
+      "last_pickup_in_month": "2024-01-31 23:00"
+    },
+    "yellow_tripdata_2024-02.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-02.parquet",
+      "bytes": 50349284,
+      "sha256": "c76c43c18c6c6664080dd920baab4928988d5786a6b65980792ca7cd796f9f20",
+      "rows": 3007526,
+      "rows_in_month": 3007511,
+      "rows_outside_month": 15,
+      "first_pickup_in_month": "2024-02-01 00:00",
+      "last_pickup_in_month": "2024-02-29 23:00"
+    },
+    "yellow_tripdata_2024-03.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-03.parquet",
+      "bytes": 60078280,
+      "sha256": "2d4cdc8fb96726cdd3803b13b02d2e61e71d45720aff0ebc693a8bdd1f249823",
+      "rows": 3582628,
+      "rows_in_month": 3582605,
+      "rows_outside_month": 23,
+      "first_pickup_in_month": "2024-03-01 00:00",
+      "last_pickup_in_month": "2024-03-31 23:00"
+    },
+    "yellow_tripdata_2024-04.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-04.parquet",
+      "bytes": 59133625,
+      "sha256": "ce37f736c7cf9e92164c850ef2b502a8f7bb590fc1804b6edbcb80293da01b89",
+      "rows": 3514289,
+      "rows_in_month": 3514280,
+      "rows_outside_month": 9,
+      "first_pickup_in_month": "2024-04-01 00:00",
+      "last_pickup_in_month": "2024-04-30 23:00"
+    },
+    "yellow_tripdata_2024-05.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-05.parquet",
+      "bytes": 62553128,
+      "sha256": "1974230be2b5a3ea92e47b5eb77f32dbf1de896d81ad8df4ab6faba52749ad23",
+      "rows": 3723833,
+      "rows_in_month": 3723800,
+      "rows_outside_month": 33,
+      "first_pickup_in_month": "2024-05-01 00:00",
+      "last_pickup_in_month": "2024-05-31 23:00"
+    },
+    "yellow_tripdata_2024-06.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-06.parquet",
+      "bytes": 59859922,
+      "sha256": "677cf14c8347f745b583f012fbdba072334c6c4efa17bfd6a64369f2ba30329c",
+      "rows": 3539193,
+      "rows_in_month": 3539142,
+      "rows_outside_month": 51,
+      "first_pickup_in_month": "2024-06-01 00:00",
+      "last_pickup_in_month": "2024-06-30 23:00"
+    },
+    "yellow_tripdata_2024-07.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-07.parquet",
+      "bytes": 52299432,
+      "sha256": "af12d6b04daeb78550799ae99933d495b27d715b6dbb0fad9bb750a4537d3070",
+      "rows": 3076903,
+      "rows_in_month": 3076856,
+      "rows_outside_month": 47,
+      "first_pickup_in_month": "2024-07-01 00:00",
+      "last_pickup_in_month": "2024-07-31 23:00"
+    },
+    "yellow_tripdata_2024-08.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-08.parquet",
+      "bytes": 51067350,
+      "sha256": "7315643dd16bafc03e27d9903edbfd35404c2550a695d0da0a3e73852d940cfb",
+      "rows": 2979183,
+      "rows_in_month": 2979132,
+      "rows_outside_month": 51,
+      "first_pickup_in_month": "2024-08-01 00:00",
+      "last_pickup_in_month": "2024-08-31 23:00"
+    },
+    "yellow_tripdata_2024-09.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-09.parquet",
+      "bytes": 61170186,
+      "sha256": "2f42e4a383a6635de803001462848d0aee2b47f6ce899126805d2d05361fb843",
+      "rows": 3633030,
+      "rows_in_month": 3632981,
+      "rows_outside_month": 49,
+      "first_pickup_in_month": "2024-09-01 00:00",
+      "last_pickup_in_month": "2024-09-30 23:00"
+    },
+    "yellow_tripdata_2024-10.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-10.parquet",
+      "bytes": 64346071,
+      "sha256": "d19fe05aa0b259af24eb47051735293287f1e6dc263ba04030ec1ab4c6ec2650",
+      "rows": 3833771,
+      "rows_in_month": 3833731,
+      "rows_outside_month": 40,
+      "first_pickup_in_month": "2024-10-01 00:00",
+      "last_pickup_in_month": "2024-10-31 23:00"
+    },
+    "yellow_tripdata_2024-11.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-11.parquet",
+      "bytes": 60658709,
+      "sha256": "5ef321876de5007a7c147a347389133fc94fd7ac28f82eb1d57d8f2cf05cfd3b",
+      "rows": 3646369,
+      "rows_in_month": 3646319,
+      "rows_outside_month": 50,
+      "first_pickup_in_month": "2024-11-01 00:00",
+      "last_pickup_in_month": "2024-11-30 23:00"
+    },
+    "yellow_tripdata_2024-12.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-12.parquet",
+      "bytes": 61524085,
+      "sha256": "41ebf7db80bebde60c58e5143c14cdf38ad04a0f3e3ff44215b3e240d55f6c78",
+      "rows": 3668371,
+      "rows_in_month": 3668337,
+      "rows_outside_month": 34,
+      "first_pickup_in_month": "2024-12-01 00:00",
+      "last_pickup_in_month": "2024-12-31 23:00"
+    },
+    "yellow_tripdata_2025-01.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet",
+      "bytes": 59158238,
+      "sha256": "9af277e4c0d3f9deb30644da822981e1e7df6af58313170fd3aa8a474485488a",
+      "rows": 3475226,
+      "rows_in_month": 3475204,
+      "rows_outside_month": 22,
+      "first_pickup_in_month": "2025-01-01 00:00",
+      "last_pickup_in_month": "2025-01-31 23:00"
+    },
+    "yellow_tripdata_2025-02.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-02.parquet",
+      "bytes": 60343086,
+      "sha256": "037cba555a73663f3a51a2c27816e40e3feb364769942bdf122b9da31e377bd3",
+      "rows": 3577543,
+      "rows_in_month": 3577512,
+      "rows_outside_month": 31,
+      "first_pickup_in_month": "2025-02-01 00:00",
+      "last_pickup_in_month": "2025-02-28 23:00"
+    },
+    "yellow_tripdata_2025-03.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-03.parquet",
+      "bytes": 69964745,
+      "sha256": "20c4b77cce457b7cfdae77c5069ca7dc91c167f876a41467f4502ab69487a186",
+      "rows": 4145257,
+      "rows_in_month": 4145224,
+      "rows_outside_month": 33,
+      "first_pickup_in_month": "2025-03-01 00:00",
+      "last_pickup_in_month": "2025-03-31 23:00"
+    },
+    "yellow_tripdata_2025-04.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-04.parquet",
+      "bytes": 67352824,
+      "sha256": "6f98938de9380a3f85600533816f0dc0e6d9b5b210e485d623952bac599bbe28",
+      "rows": 3970553,
+      "rows_in_month": 3970546,
+      "rows_outside_month": 7,
+      "first_pickup_in_month": "2025-04-01 00:00",
+      "last_pickup_in_month": "2025-04-30 23:00"
+    },
+    "yellow_tripdata_2025-05.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-05.parquet",
+      "bytes": 77837865,
+      "sha256": "7ef46bcd0fceee7f8c0bb38a532be05bceefabb512d4bb0b32a7727dd862b15c",
+      "rows": 4591845,
+      "rows_in_month": 4591821,
+      "rows_outside_month": 24,
+      "first_pickup_in_month": "2025-05-01 00:00",
+      "last_pickup_in_month": "2025-05-31 23:00"
+    },
+    "yellow_tripdata_2025-06.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-06.parquet",
+      "bytes": 73542954,
+      "sha256": "1bea7f5b09c744414451fa7fef09fbc5a393ffb1621c859be6ba0df23a14e1b6",
+      "rows": 4322960,
+      "rows_in_month": 4322940,
+      "rows_outside_month": 20,
+      "first_pickup_in_month": "2025-06-01 00:00",
+      "last_pickup_in_month": "2025-06-30 23:00"
+    },
+    "yellow_tripdata_2025-07.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-07.parquet",
+      "bytes": 66943728,
+      "sha256": "1efa6a0458dc60341f7f81dcbb5015af731f42d1a109f4e0d594dd46970fd4ef",
+      "rows": 3898963,
+      "rows_in_month": 3898956,
+      "rows_outside_month": 7,
+      "first_pickup_in_month": "2025-07-01 00:00",
+      "last_pickup_in_month": "2025-07-31 23:00"
+    },
+    "yellow_tripdata_2025-08.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-08.parquet",
+      "bytes": 62293743,
+      "sha256": "b982ace703e3564d92e94edae5ec93515f4f1fb07a5b95e7404c32464c1a6a89",
+      "rows": 3574091,
+      "rows_in_month": 3574074,
+      "rows_outside_month": 17,
+      "first_pickup_in_month": "2025-08-01 00:00",
+      "last_pickup_in_month": "2025-08-31 23:00"
+    },
+    "yellow_tripdata_2025-09.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-09.parquet",
+      "bytes": 72432945,
+      "sha256": "cd39b9901f01d1fd752d45cbaec91ee5f68c4dddf9e261e938c1dbab404644c7",
+      "rows": 4251015,
+      "rows_in_month": 4251008,
+      "rows_outside_month": 7,
+      "first_pickup_in_month": "2025-09-01 00:00",
+      "last_pickup_in_month": "2025-09-30 23:00"
+    },
+    "yellow_tripdata_2025-10.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-10.parquet",
+      "bytes": 75267589,
+      "sha256": "e1f63caf331bc6230d9c6f757cb88e55fdc2bddde185fb414d2c947abdc773c3",
+      "rows": 4428699,
+      "rows_in_month": 4428686,
+      "rows_outside_month": 13,
+      "first_pickup_in_month": "2025-10-01 00:00",
+      "last_pickup_in_month": "2025-10-31 23:00"
+    },
+    "yellow_tripdata_2025-11.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-11.parquet",
+      "bytes": 71134255,
+      "sha256": "2cf2f3127f96d4d5dea30f8afe05119cf8e4ba57bd9e60b789d3f296fc8459ab",
+      "rows": 4181444,
+      "rows_in_month": 4181420,
+      "rows_outside_month": 24,
+      "first_pickup_in_month": "2025-11-01 00:00",
+      "last_pickup_in_month": "2025-11-30 23:00"
+    },
+    "yellow_tripdata_2025-12.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-12.parquet",
+      "bytes": 73701327,
+      "sha256": "eaba7ff61ebb6453fc6f673fda43d621380307f869b768b124992e8486c785e1",
+      "rows": 4305006,
+      "rows_in_month": 4304997,
+      "rows_outside_month": 9,
+      "first_pickup_in_month": "2025-12-01 00:00",
+      "last_pickup_in_month": "2025-12-31 23:00"
+    },
+    "yellow_tripdata_2026-01.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2026-01.parquet",
+      "bytes": 64165080,
+      "sha256": "8b3933fe6f0d7b6d8826613c0dd724edc680ff7c49e2bd4c7635c05102728637",
+      "rows": 3724889,
+      "rows_in_month": 3724882,
+      "rows_outside_month": 7,
+      "first_pickup_in_month": "2026-01-01 00:00",
+      "last_pickup_in_month": "2026-01-31 23:00"
+    },
+    "yellow_tripdata_2026-02.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2026-02.parquet",
+      "bytes": 58683353,
+      "sha256": "5352ca800f29c40a221ed5b0c6392c451fde7fcd236a73651bd5aea74713a26c",
+      "rows": 3399866,
+      "rows_in_month": 3399850,
+      "rows_outside_month": 16,
+      "first_pickup_in_month": "2026-02-01 00:00",
+      "last_pickup_in_month": "2026-02-28 23:00"
+    },
+    "yellow_tripdata_2026-03.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2026-03.parquet",
+      "bytes": 67891249,
+      "sha256": "d7af794a7ac06cbbb5afb4d1df9e86d84f2e878584de708ff2ffca4bd7d234d9",
+      "rows": 3952451,
+      "rows_in_month": 3952432,
+      "rows_outside_month": 19,
+      "first_pickup_in_month": "2026-03-01 00:00",
+      "last_pickup_in_month": "2026-03-31 23:00"
+    },
+    "yellow_tripdata_2026-04.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2026-04.parquet",
+      "bytes": 64818115,
+      "sha256": "e03b82d5722a6b21d4fbce011afd8837495202c0b5db77ff0d8d15dd80834ba8",
+      "rows": 3831240,
+      "rows_in_month": 3831228,
+      "rows_outside_month": 12,
+      "first_pickup_in_month": "2026-04-01 00:00",
+      "last_pickup_in_month": "2026-04-30 23:00"
+    },
+    "yellow_tripdata_2026-05.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2026-05.parquet",
+      "bytes": 69699174,
+      "sha256": "9aa5a1609e2bf07d9051b7d530de05b1019e12a560ecb2c59c137c8b3a8b6750",
+      "rows": 4090836,
+      "rows_in_month": 4090822,
+      "rows_outside_month": 14,
+      "first_pickup_in_month": "2026-05-01 00:00",
+      "last_pickup_in_month": "2026-05-31 23:00"
+    },
+    "yellow_tripdata_2026-06.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2026-06.parquet",
+      "bytes": 65465637,
+      "sha256": "f340c62a18885c56176433c9db28e97d0a8a14e6e49869276ad8afb20ebf088b",
+      "rows": 3837248,
+      "rows_in_month": 3837231,
+      "rows_outside_month": 17,
+      "first_pickup_in_month": "2026-06-01 00:00",
+      "last_pickup_in_month": "2026-06-30 23:00"
+    },
+    "yellow_tripdata_2026-07.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2026-07.parquet",
+      "bytes": 61685033,
+      "sha256": "3260bb629c2f334055f8a566cbb02c15476b15120c45d7ad0aae46fc4bb06612",
+      "rows": 3530109,
+      "rows_in_month": 3530063,
+      "rows_outside_month": 46,
+      "first_pickup_in_month": "2026-07-01 00:00",
+      "last_pickup_in_month": "2026-07-31 23:00"
+    },
+    "yellow_tripdata_2026-08.parquet": {
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2026-08.parquet",
+      "bytes": 59043961,
+      "sha256": "6683a025443afcbb28ac4f238fcbb6334767dc69fab4a16b1eb16a78dcd013cd",
+      "rows": 3336716,
+      "rows_in_month": 3336701,
+      "rows_outside_month": 15,
+      "first_pickup_in_month": "2026-08-01 00:00",
+      "last_pickup_in_month": "2026-08-31 23:00"
+    },
+    "USW00094728.csv.gz": {
+      "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USW00094728.csv.gz",
+      "bytes": 1818449,
+      "sha256": "15652efaf403b87d9635880030b34e9d00116a196832fe62d1e6322d410912cc"
+    }
+  }
+}
